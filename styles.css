@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap");
 /* Root color palette — adjust to match the actual Luxury Medical Group logo */
 :root {
   --lm-primary: #b89a5a;
@@ -835,3 +836,7 @@ a:hover {
 }
 
 }
+
+/* 2026-12 re-theme to match the new site */
+:root{--lm-primary:#c9a45c;--lm-primary-dark:#8b6b2f;--lm-bg:#050505;--lm-surface:#0c0b09;--lm-surface-soft:#16140f;--lm-text:#f4eee2;--lm-muted:#a8a091;--lm-accent:#f3dfa6;--lm-border:#2c2618;--lm-font-sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3,.lm-logo-text,.lm-section-title{font-family:"Cinzel",Georgia,serif;letter-spacing:.04em}
